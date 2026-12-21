@@ -1,0 +1,12 @@
+{
+  "name": "skyphone-mcp",
+  "displayName": "Skyphone MCP (Desktop + Android)",
+  "version": "0.2.0",
+  "description": "Lightweight local MCP plugin that lets your AI agent inspect and control this Windows desktop (UI Automation, GDI screenshot, SendInput, windows, clipboard) and connected Android devices (adb + persistent scrcpy) without Skydive or paid ChatGPT subscriptions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "列出当前桌面和已连接的安卓设备，并查看当前前台窗口的 UI 控件树",
+    "打开记事本并输入一段中文测试文字，再用 act_and_observe 截图确认",
+    "列出当前打开的窗口，帮我把指定窗口切到前台并读取剪贴板内容"
+  ]
+}

@@ -1,0 +1,15 @@
+# Build artifacts & binaries
+dist/
+*.exe
+*.exe.old
+*.zip
+*.sha256
+*.bak
+
+# Local IDE / OS / temp files
+.vscode/
+.idea/
+*.tmp
+*.tmp-*
+Thumbs.db
+.DS_Store
